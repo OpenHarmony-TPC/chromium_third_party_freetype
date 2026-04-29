@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "freetype2",
+        "License": "FTL;GPL-2.0-or-later",
+        "License File": "docs/FTL.TXT;docs/GPLv2.TXT",
+        "Version Number": "32fc0af22206327ffd06e1d025f13b11fd8d1a46",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/src/third_party/freetype2.git@32fc0af22206327ffd06e1d025f13b11fd8d1a46",
+        "Description": "FreeType字体渲染库"
+    }
+]
